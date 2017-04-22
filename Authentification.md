@@ -11,7 +11,7 @@ CREATE TABLE IF NOT EXISTS `user` (
     `modified` datetime DEFAULT NULL
 ) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=latin1; 
 ```
-Tous les champs ne sont pas utilisés pourle moment.
+Tous les champs ne sont pas utilisés pour le moment.
 
 Le fichier **App/Model/User.php** est le modèle et le fichier **App/Controller/UserController.php** est le contrôleur.
 Le fichier **App/View/user/login.ctp** est le formulaire de login au format HTML. Dans le fichier de configuration la variable **salt**, détermine le hachage du mot de passe.
